@@ -1,5 +1,3 @@
-import { json } from "node:stream/consumers";
-
 let heroes: string = "5";
 
 let heroesName: number = (heroes as string).length;
